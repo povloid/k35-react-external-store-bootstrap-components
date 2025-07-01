@@ -4,4 +4,4 @@ export declare const Textarea: (props: {
     id?: string;
     placeholder?: string;
     cursor: Cursor<TextareaAppState>;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;

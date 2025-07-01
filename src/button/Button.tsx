@@ -29,17 +29,19 @@ export interface ButtonProps {
     size?: bootstrapByttonSizes
     children?: ReactNode
     disabled?: boolean
+    active?: boolean
 }
 
 export const Button = ({
     onClick,
     type,
     size,
+    active,
     disabled,
     children,
 }: ButtonProps) => (
     <button type="button"
-        className={`btn btn-${type || "secondary"}` + (size ? ` btn-${size || ""}` : "")}
+        className={`btn btn-${type || "secondary"}` + (size ? ` btn-${size || ""}` : "") + (active ? "active" : "")}
         disabled={disabled}
         onClick={(e) => {
             e.stopPropagation()

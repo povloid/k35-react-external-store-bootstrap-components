@@ -7,9 +7,9 @@ export interface SwitchProps {
     disabled?: boolean;
     children?: ReactNode;
 }
-export declare const Switch: ({ id, cursor, disabled, children }: SwitchProps) => import("react/jsx-runtime").JSX.Element;
+export declare const Switch: ({ id, cursor, disabled, children }: SwitchProps) => import("react").JSX.Element;
 export interface SwitchComponentWithLabelProps extends SwitchProps {
     yes?: string;
     no?: string;
 }
-export declare const SwitchWithText: (props: SwitchComponentWithLabelProps) => import("react/jsx-runtime").JSX.Element;
+export declare const SwitchWithText: (props: SwitchComponentWithLabelProps) => import("react").JSX.Element;

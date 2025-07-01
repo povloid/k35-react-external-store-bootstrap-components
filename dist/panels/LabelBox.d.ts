@@ -5,4 +5,4 @@ export declare const LabelBox: (props: {
     title?: string;
     className?: string;
     children?: ReactNode;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;

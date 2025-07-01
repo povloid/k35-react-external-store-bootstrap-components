@@ -3,4 +3,4 @@ import { PaginatorAppState } from "./PaginatorAppState";
 export declare const Paginator: (props: {
     cursor: Cursor<PaginatorAppState>;
     onChange?: () => void;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;

@@ -9,9 +9,10 @@ export interface ButtonProps {
     size?: bootstrapByttonSizes;
     children?: ReactNode;
     disabled?: boolean;
+    active?: boolean;
 }
-export declare const Button: ({ onClick, type, size, disabled, children, }: ButtonProps) => import("react/jsx-runtime").JSX.Element;
+export declare const Button: ({ onClick, type, size, active, disabled, children, }: ButtonProps) => import("react").JSX.Element;
 export interface ButtonWithStateProps extends ButtonProps {
     cursor: Cursor<ButtonAppState>;
 }
-export declare const ButtonWithState: (props: ButtonWithStateProps) => import("react/jsx-runtime").JSX.Element;
+export declare const ButtonWithState: (props: ButtonWithStateProps) => import("react").JSX.Element;

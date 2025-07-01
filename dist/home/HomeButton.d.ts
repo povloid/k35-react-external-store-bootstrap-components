@@ -1,1 +1,1 @@
-export declare const HomeButton: () => import("react/jsx-runtime").JSX.Element;
+export declare const HomeButton: () => import("react").JSX.Element;

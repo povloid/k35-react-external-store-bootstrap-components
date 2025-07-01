@@ -12,4 +12,4 @@ export declare const Input: (props: {
     size?: "xl" | "lg" | "sm";
     min?: number;
     max?: number;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;

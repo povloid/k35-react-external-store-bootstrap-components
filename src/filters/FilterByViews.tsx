@@ -19,25 +19,21 @@ export const FiterBlock = ({
 
     return (
         <div className={className}>
-            <div>
+            <div className="d-flex justify-content-start">
                 <small>
-                    <small>
-                        <button
-                            type="button"
-                            className="btn-close"
-                            onClick={(e) => {
-                                e.stopPropagation()
-                                cursor.update(fileterBySetActiveAsU(false)).push()
+                    <button
+                        type="button"
+                        className="btn-close"
+                        onClick={(e) => {
+                            e.stopPropagation()
+                            cursor.update(fileterBySetActiveAsU(false)).push()
 
-                                if (onClose) onClose()
-                            }}></button>
-                    </small>
-
-                    <label>{title}</label>
+                            if (onClose) onClose()
+                        }}></button>
                 </small>
+                <label>{title}</label>
             </div>
-
             {children}
-        </div>
+        </div >
     )
 }

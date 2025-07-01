@@ -1,10 +1,8 @@
 import { Cursor, useCursor } from "@k35/react-external-store";
-import { InputTypeAttribute } from "./Input";
 import { InputDateAppState } from "./InputDateAppState";
 
 export const InputDate = (props: {
     id?: string;
-    type?: InputTypeAttribute,
     placeholder?: string;
     cursor: Cursor<InputDateAppState>;
 }) => {
@@ -19,7 +17,7 @@ export const InputDate = (props: {
             id={props.id}
             value={value}
             onChange={onChange}
-            type={props.type}
+            type="date"
             placeholder={props.placeholder}
         />
     )

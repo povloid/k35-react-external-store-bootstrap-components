@@ -5,19 +5,25 @@ export type InputDateAppState = string
 
 export const inputDateAppStateInit: InputDateAppState = ""
 
-export const inputDateValue = (state: InputDateAppState) => new Date(state);
+export const newInputDateAppStateInit = (): InputDateAppState => ""
 
-export const inputDateValueOrUndefined = (state: InputDateAppState) => state?.trim().length > 0 ? new Date(state) : undefined;
+
+export const inputDateValue = (state: InputDateAppState): Date | undefined =>
+    state?.trim().length > 0
+        ? new Date(state)
+        : undefined;
+
+export const getInputDateValueWithTZ = (state: InputDateAppState): Date | undefined =>
+    state?.trim().length > 0
+        ? new Date(Date.parse(state) + new Date().getTimezoneOffset() * 60 * 1000)
+        : undefined;
 
 export const inputDateSetValue = (state: InputDateAppState, date?: Date): InputDateAppState => {
 
     if (!date) return ""
 
-    const year = new String(date.getFullYear()).padStart(4, '0')
-    const month = new String(date.getMonth() + 1).padStart(2, '0')
-    const day = new String(date.getDate()).padStart(2, '0')
+    return date.toISOString()
 
-    return `${year}-${month}-${day}`
 }
 
 export const inputDateSetValueU = asUpdate(inputDateSetValue)

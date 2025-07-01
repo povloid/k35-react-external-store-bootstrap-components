@@ -6,14 +6,14 @@ export declare const Modal: (props: {
     centred?: boolean;
     cursor: Cursor<ModalAppState>;
     children?: ReactNode;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;
 export declare const ModalHeader: (props: {
     onClose?: () => void;
     children?: ReactNode;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;
 export declare const ModalBody: ({ children }: {
     children?: ReactNode;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;
 export declare const ModalFooter: (props: {
     children?: ReactNode;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;

@@ -4,7 +4,7 @@ import { HashScreensAppState } from "./HashScreensAppState";
 export declare const HashScreens: <T extends string>(props: {
     cursor: Cursor<HashScreensAppState<T>>;
     children?: ReactNode;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;
 export interface HashScreenProps<T extends string> extends PropsWithChildren {
     hash: T;
 }

@@ -6,6 +6,6 @@ export var InputDate = function (props) {
     var onChange = function (e) {
         return cursor.update(function () { return e.target.value; }).push();
     };
-    return (_jsx("input", { className: "form-control", id: props.id, value: value, onChange: onChange, type: props.type, placeholder: props.placeholder }));
+    return (_jsx("input", { className: "form-control", id: props.id, value: value, onChange: onChange, type: "date", placeholder: props.placeholder }));
 };
 //# sourceMappingURL=InputDate.js.map

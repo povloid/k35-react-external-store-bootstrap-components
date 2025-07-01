@@ -6,7 +6,7 @@ export declare const Alert: ({ type, children, onClose }: {
     type: bootstrapType;
     children?: ReactNode;
     onClose?: () => void;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;
 export declare const Alerts: ({ cursor }: {
     cursor: Cursor<AlertsAppState>;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;

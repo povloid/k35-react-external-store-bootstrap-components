@@ -7,4 +7,4 @@ export declare const Navbar: <T extends string>(props: {
         body: ReactNode;
     };
     cursor: Cursor<NavbarAppState<T>>;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;

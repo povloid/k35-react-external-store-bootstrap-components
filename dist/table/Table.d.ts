@@ -22,4 +22,4 @@ export declare const Table: <T>(props: {
     borderless?: boolean;
     className?: string;
     caption?: ReactNode;
-}) => import("react/jsx-runtime").JSX.Element;
+}) => import("react").JSX.Element;

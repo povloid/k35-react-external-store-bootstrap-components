@@ -6,4 +6,4 @@ export declare const FiterBlock: ({ cursor, children, className, onClose }: {
     children?: ReactNode;
     className?: string;
     onClose?: () => void;
-}) => import("react/jsx-runtime").JSX.Element | undefined;
+}) => import("react").JSX.Element | undefined;
