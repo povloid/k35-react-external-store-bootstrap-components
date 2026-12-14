@@ -1,4 +1,4 @@
-import { ButtonProps, ButtonWithStateProps } from "./Button";
+import { ButtonProps, ButtonWithStateProps } from "./ButtonView";
 export declare const AddButton: (props: ButtonProps) => import("react").JSX.Element;
 export declare const AddButtonWithState: (props: ButtonWithStateProps) => import("react").JSX.Element;
 export declare const EditButton: (props: ButtonProps) => import("react").JSX.Element;

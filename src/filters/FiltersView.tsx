@@ -1,6 +1,6 @@
 import { useCursor } from "@k35/react-external-store";
 import { ReactNode } from "react";
-import { IconMdi } from "../icon/IconMdi";
+import { IconMdi } from "../icon/IconMdiView";
 import { fileterBySetActive } from "./FilterByAppState";
 import { FiltersService } from "./FiltersService";
 

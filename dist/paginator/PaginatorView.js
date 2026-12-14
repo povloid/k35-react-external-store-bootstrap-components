@@ -1,6 +1,6 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { useCursor } from "@k35/react-external-store";
-import { IconMdi } from "../icon/IconMdi";
+import { IconMdi } from "../icon/IconMdiView";
 import { paginatorSetPageSizeU, paginatorSizes, paginatorToFirstPage, paginatorToNextPage, paginatorToPrevPage } from "./PaginatorAppState";
 export var Paginator = function (props) {
     var _a = useCursor(props.cursor), page = _a.page, size = _a.size;

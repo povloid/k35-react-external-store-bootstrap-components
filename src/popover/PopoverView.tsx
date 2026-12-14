@@ -1,5 +1,5 @@
 import { ReactNode, useState } from "react"
-import { IconMdi } from "../icon/IconMdi"
+import { IconMdi } from "../icon/IconMdiView"
 
 
 
@@ -19,9 +19,11 @@ export const Popover = (
 
 
     return (
-        <button className="btn btn-link bth-sm" style={{ width: 24, height: 24, padding: 0, position: "relative" }}
-            onClick={toggleShow}>
-            <IconMdi iname="information-outline" />
+        <div style={{ width: 24, height: 24, padding: 0, position: "relative" }} >
+            <button className="btn btn-link bth-sm" style={{ width: 24, height: 24, padding: 0 }}
+                onClick={toggleShow}>
+                <IconMdi iname="information-outline" />
+            </button>
             {show &&
                 <div className="popover fade bs-popover-right show"
                     style={{
@@ -36,9 +38,8 @@ export const Popover = (
                     </div>
                     <h3 className="popover-header">
                         {header}
-
                         <button type="button" className="btn-close"
-                            data-bs-dismiss="modal" aria-label="Close"
+                            aria-label="Close"
                             style={{
                                 position: "absolute",
                                 right: 5,
@@ -55,6 +56,6 @@ export const Popover = (
                     </div>
                 </div>
             }
-        </button>
+        </div>
     )
 }

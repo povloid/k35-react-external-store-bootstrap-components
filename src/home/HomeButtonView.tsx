@@ -1,4 +1,4 @@
-import { IconMdi } from "../icon/IconMdi";
+import { IconMdi } from "../icon/IconMdiView";
 
 export const HomeButton = () =>
     <div className="text-muted">

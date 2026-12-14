@@ -1,6 +1,6 @@
 import { Children, isValidElement, ReactNode } from "react";
-import { IconMdi } from "../icon/IconMdi";
 import { IconMdiIName } from "../icon/IconMdiIname";
+import { IconMdi } from "../icon/IconMdiView";
 
 let index = 0
 

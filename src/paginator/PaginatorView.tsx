@@ -1,6 +1,6 @@
 import { Cursor, useCursor } from "@k35/react-external-store";
 import { ChangeEvent } from "react";
-import { IconMdi } from "../icon/IconMdi";
+import { IconMdi } from "../icon/IconMdiView";
 import {
     PaginatorAppState,
     paginatorSetPageSizeU,

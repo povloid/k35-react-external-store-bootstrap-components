@@ -1,6 +1,6 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { Children, isValidElement } from "react";
-import { IconMdi } from "../icon/IconMdi";
+import { IconMdi } from "../icon/IconMdiView";
 var index = 0;
 function getIndex() {
     return index++;

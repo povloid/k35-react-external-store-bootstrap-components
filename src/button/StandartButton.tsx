@@ -1,6 +1,6 @@
 import { useCursor } from "@k35/react-external-store"
-import { IconMdi } from '../icon/IconMdi'
-import { Button, ButtonProps, ButtonWithStateProps } from "./Button"
+import { IconMdi } from '../icon/IconMdiView'
+import { Button, ButtonProps, ButtonWithStateProps } from "./ButtonView"
 
 export const AddButton = (props: ButtonProps) =>
     <Button {...props}><IconMdi iname="plus" />  Добавить</Button>

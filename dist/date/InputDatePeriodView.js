@@ -1,9 +1,9 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { useCursor } from "@k35/react-external-store";
 import { Fragment } from "react/jsx-runtime";
-import { Button } from "../button/Button";
-import { IconMdi } from "../icon/IconMdi";
-import { InputDate } from "../input/InputDate";
+import { Button } from "../button/ButtonView";
+import { IconMdi } from "../icon/IconMdiView";
+import { InputDate } from "../input/InputDateView";
 import { disableToDate, enableToDate } from "./InputDatePeriodAppState";
 export var InputDatePeriod = function (_a) {
     var cursor = _a.cursor;

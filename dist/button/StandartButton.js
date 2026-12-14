@@ -11,8 +11,8 @@ var __assign = (this && this.__assign) || function () {
 };
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { useCursor } from "@k35/react-external-store";
-import { IconMdi } from '../icon/IconMdi';
-import { Button } from "./Button";
+import { IconMdi } from '../icon/IconMdiView';
+import { Button } from "./ButtonView";
 export var AddButton = function (props) {
     return _jsxs(Button, __assign({}, props, { children: [_jsx(IconMdi, { iname: "plus" }), "  \u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C"] }));
 };

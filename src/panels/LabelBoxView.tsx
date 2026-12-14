@@ -1,6 +1,6 @@
 import { ReactNode } from "react"
-import { IconMdi } from "../icon/IconMdi"
 import { IconMdiIName } from "../icon/IconMdiIname"
+import { IconMdi } from "../icon/IconMdiView"
 
 export const LabelBox = (props: {
     icon?: IconMdiIName

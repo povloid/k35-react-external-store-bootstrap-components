@@ -1,6 +1,6 @@
 
 import { NavbarItemState } from "../navbar/NavbarAppState";
-import { HomeButton } from "./HomeButton";
+import { HomeButton } from "./HomeButtonView";
 
 export const homeNavBarItem = <T extends string>(): NavbarItemState<T> => ({
     text: HomeButton(),
