@@ -39,4 +39,6 @@ export * from "./currency/CurrencyView";
 export * from "./popover/PopoverView";
 export * from "./date/InputDatePeriodAppState";
 export * from "./date/InputDatePeriodView";
+export * from "./date/InputDatePeriodAppState";
+export * from "./date/InputDatePeriodView";
 export * from "./types";

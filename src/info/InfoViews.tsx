@@ -2,6 +2,7 @@ import { Children, isValidElement, ReactNode } from "react";
 import { IconMdiIName } from "../icon/IconMdiIname";
 import { IconMdi } from "../icon/IconMdiView";
 
+
 let index = 0
 
 function getIndex() {
@@ -133,5 +134,3 @@ export const InfoItem = ({
 
     )
 }
-
-

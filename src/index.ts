@@ -6,7 +6,9 @@ export * from "./button/ButtonView"
 export * from "./button/StandartButton"
 
 export * from "./hash-screens/HashScreensAppState"
+
 export * from "./hash-screens/HashScreensView"
+
 export * from "./hash-screens/HashTools"
 
 export * from "./icon/IconMdiIname"
@@ -57,6 +59,9 @@ export * from "./panels/PanelView"
 export * from "./currency/CurrencyView"
 
 export * from "./popover/PopoverView"
+
+export * from "./date/InputDatePeriodAppState"
+export * from "./date/InputDatePeriodView"
 
 export * from "./date/InputDatePeriodAppState"
 export * from "./date/InputDatePeriodView"
