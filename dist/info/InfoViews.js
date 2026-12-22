@@ -19,7 +19,7 @@ var isEmpty = function (children) {
 };
 export var InfoBox = function (_a) {
     var children = _a.children, className = _a.className;
-    return _jsx("div", { className: "mb-3 border border-1 p-2 rounded ".concat(className), children: children });
+    return _jsx("div", { className: "mb-3 ".concat(className), children: children });
 };
 export var InfoIndexedGroup = function (_a) {
     var children = _a.children, className = _a.className;

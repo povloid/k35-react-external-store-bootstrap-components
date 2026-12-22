@@ -25,7 +25,7 @@ const isEmpty = (children: ReactNode): boolean =>
 
 
 export const InfoBox = ({ children, className }: { children?: ReactNode, className?: string }) =>
-    <div className={`mb-3 border border-1 p-2 rounded ${className}`}>
+    <div className={`mb-3 ${className}`}>
         {children}
     </div>
 
