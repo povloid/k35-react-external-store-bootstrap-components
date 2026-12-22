@@ -108,11 +108,13 @@ export const InfoItemsBlock = ({ title, children, icon, className }: { title?: s
 export const InfoItem = ({
     label,
     children,
-    className
+    className,
+    description
 }: {
     label: ReactNode
     children?: ReactNode
     className?: string
+    description?: string
 }) => {
 
     if (children === undefined
@@ -129,7 +131,10 @@ export const InfoItem = ({
             <td align="right" className="text-muted" width="60%">
                 {label}
             </td>
-            <td className={className}>{children}</td>
+            <td className={className}>
+                {children}
+                {description && <p className="m-10">{description}</p>}
+            </td>
         </tr>
 
     )

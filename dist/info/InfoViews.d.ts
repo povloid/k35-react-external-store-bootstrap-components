@@ -21,8 +21,9 @@ export declare const InfoItemsBlock: ({ title, children, icon, className }: {
     icon?: IconMdiIName;
     className?: string;
 }) => import("react").JSX.Element | undefined;
-export declare const InfoItem: ({ label, children, className }: {
+export declare const InfoItem: ({ label, children, className, description }: {
     label: ReactNode;
     children?: ReactNode;
     className?: string;
+    description?: string;
 }) => import("react").JSX.Element | undefined;
