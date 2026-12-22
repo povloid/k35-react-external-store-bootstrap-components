@@ -4,4 +4,7 @@ export declare const InputDate: (props: {
     id?: string;
     placeholder?: string;
     cursor: Cursor<InputDateAppState>;
+    size?: "xl" | "lg" | "sm";
+    className?: string;
+    disabled?: boolean;
 }) => import("react").JSX.Element;

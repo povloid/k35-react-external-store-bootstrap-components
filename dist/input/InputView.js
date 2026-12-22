@@ -11,7 +11,8 @@ export var Input = function (props) {
             props.onChange();
     };
     var className = "form-control"
-        + (props.size ? " form-control-".concat(props.size) : "");
-    return (_jsx("input", { className: className, id: props.id, value: value, onChange: onChange, type: props.type, placeholder: props.placeholder, autoComplete: props.autoComplete, min: props.min, max: props.max }));
+        + (props.size ? " form-control-".concat(props.size) : "")
+        + (props.className ? " ".concat(props.className) : "");
+    return (_jsx("input", { className: className, id: props.id, value: value, onChange: onChange, type: props.type, placeholder: props.placeholder, autoComplete: props.autoComplete, min: props.min, max: props.max, disabled: props.disabled }));
 };
 //# sourceMappingURL=InputView.js.map

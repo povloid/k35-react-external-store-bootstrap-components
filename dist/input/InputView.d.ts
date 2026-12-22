@@ -12,4 +12,6 @@ export declare const Input: (props: {
     size?: "xl" | "lg" | "sm";
     min?: number;
     max?: number;
+    className?: string;
+    disabled?: boolean;
 }) => import("react").JSX.Element;

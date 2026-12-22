@@ -31,6 +31,8 @@ export const Input = (props: {
     size?: "xl" | "lg" | "sm"
     min?: number
     max?: number
+    className?: string
+    disabled?: boolean
 }) => {
     const { cursor } = props;
     const state = useCursor(cursor);
@@ -44,6 +46,7 @@ export const Input = (props: {
 
     const className = "form-control"
         + (props.size ? ` form-control-${props.size}` : "")
+        + (props.className ? ` ${props.className}` : "")
 
     return (
         <input className={className}
@@ -55,6 +58,7 @@ export const Input = (props: {
             autoComplete={props.autoComplete}
             min={props.min}
             max={props.max}
+            disabled={props.disabled}
         />
     )
 };

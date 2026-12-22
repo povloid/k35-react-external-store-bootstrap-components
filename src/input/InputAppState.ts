@@ -7,7 +7,7 @@ export const inputAppStateInit: InputAppState = ""
 
 export const inputValue = (state: InputAppState) => state;
 
-export const inputValueOrUndefined = (state: InputAppState) => state.length > 0 ? state : undefined;
+export const inputValueOrUndefined = (state: InputAppState) => state?.length > 0 ? state : undefined;
 export const inputValueOrUndefinedWhenEmpty = inputValueOrUndefined
 
 export const inputSetValue = (state: InputAppState, value?: string): InputAppState => value ?? "";
