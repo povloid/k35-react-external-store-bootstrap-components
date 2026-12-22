@@ -62,6 +62,6 @@ export var InfoItem = function (_a) {
             || ((_c = children === null || children === void 0 ? void 0 : children.props) === null || _c === void 0 ? void 0 : _c.value) === null
             || ((_d = children === null || children === void 0 ? void 0 : children.props) === null || _d === void 0 ? void 0 : _d.value) === 0))
         return;
-    return (_jsxs("tr", { children: [_jsx("td", { align: "right", className: "text-muted", width: "60%", children: label }), _jsxs("td", { className: className, children: [children, description && _jsx("p", { className: "m-10", children: description })] })] }));
+    return (_jsxs("tr", { children: [_jsx("td", { align: "right", className: "text-muted", width: "60%", children: label }), _jsxs("td", { className: className, children: [children, description && _jsx("p", { className: "m-10 text-muted", children: _jsx("small", { children: description }) })] })] }));
 };
 //# sourceMappingURL=InfoViews.js.map

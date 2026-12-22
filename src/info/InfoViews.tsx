@@ -133,7 +133,7 @@ export const InfoItem = ({
             </td>
             <td className={className}>
                 {children}
-                {description && <p className="m-10">{description}</p>}
+                {description && <p className="m-10 text-muted"><small>{description}</small></p>}
             </td>
         </tr>
 
