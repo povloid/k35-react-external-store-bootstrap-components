@@ -1,16 +1,19 @@
-import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
-import { useCursor } from "@k35/react-external-store";
-import { fileterBySetActiveAsU } from "./FilterByAppState";
-export var FiterBlock = function (_a) {
-    var cursor = _a.cursor, children = _a.children, className = _a.className, onClose = _a.onClose;
-    var _b = useCursor(cursor), isActive = _b.isActive, title = _b.title;
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.FiterBlock = void 0;
+const jsx_runtime_1 = require("react/jsx-runtime");
+const react_external_store_1 = require("@k35/react-external-store");
+const FilterByAppState_1 = require("./FilterByAppState");
+const FiterBlock = ({ cursor, children, className, onClose }) => {
+    const { isActive, title } = (0, react_external_store_1.useCursor)(cursor);
     if (!isActive)
         return;
-    return (_jsxs("div", { className: className, children: [_jsxs("div", { className: "d-flex justify-content-start", children: [_jsx("small", { children: _jsx("button", { type: "button", className: "btn-close", onClick: function (e) {
+    return ((0, jsx_runtime_1.jsxs)("div", { className: className, children: [(0, jsx_runtime_1.jsxs)("div", { className: "d-flex justify-content-start", children: [(0, jsx_runtime_1.jsx)("small", { children: (0, jsx_runtime_1.jsx)("button", { type: "button", className: "btn-close", onClick: (e) => {
                                 e.stopPropagation();
-                                cursor.update(fileterBySetActiveAsU(false)).push();
+                                cursor.update((0, FilterByAppState_1.fileterBySetActiveAsU)(false)).push();
                                 if (onClose)
                                     onClose();
-                            } }) }), _jsx("label", { children: title })] }), children] }));
+                            } }) }), (0, jsx_runtime_1.jsx)("label", { children: title })] }), children] }));
 };
+exports.FiterBlock = FiterBlock;
 //# sourceMappingURL=FilterByViews.js.map

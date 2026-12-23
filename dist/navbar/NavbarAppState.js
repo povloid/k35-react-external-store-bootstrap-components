@@ -1,26 +1,19 @@
-var __assign = (this && this.__assign) || function () {
-    __assign = Object.assign || function(t) {
-        for (var s, i = 1, n = arguments.length; i < n; i++) {
-            s = arguments[i];
-            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
-                t[p] = s[p];
-        }
-        return t;
-    };
-    return __assign.apply(this, arguments);
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.navbarGetCurrentDefaultScreen = exports.navbarSetupActivesFromWindow = exports.navbarSetActiveU = exports.navbarSetActive = void 0;
+const fp_1 = require("@k35/fp");
+const HashTools_1 = require("../hash-screens/HashTools");
+const navbarSetActive = (state, activeItem) => {
+    const items = state.items.map(item => ({ ...item, active: item.href === activeItem.href }));
+    return { ...state, items };
 };
-import { asUpdate } from "@k35/fp";
-import { getWindowLocationHash } from "../hash-screens/HashTools";
-export var navbarSetActive = function (state, activeItem) {
-    var items = state.items.map(function (item) { return (__assign(__assign({}, item), { active: item.href === activeItem.href })); });
-    return __assign(__assign({}, state), { items: items });
+exports.navbarSetActive = navbarSetActive;
+exports.navbarSetActiveU = (0, fp_1.asUpdate)(exports.navbarSetActive);
+const navbarSetupActivesFromWindow = (state) => {
+    const items = state.items.map(item => ({ ...item, active: item.href === window.location.hash }));
+    return { ...state, items };
 };
-export var navbarSetActiveU = asUpdate(navbarSetActive);
-export var navbarSetupActivesFromWindow = function (state) {
-    var items = state.items.map(function (item) { return (__assign(__assign({}, item), { active: item.href === window.location.hash })); });
-    return __assign(__assign({}, state), { items: items });
-};
-export var navbarGetCurrentDefaultScreen = function (state, defaultScreen) {
-    return state.items.map(function (o) { return o.href; }).find(function (o) { return o === getWindowLocationHash(); }) || defaultScreen;
-};
+exports.navbarSetupActivesFromWindow = navbarSetupActivesFromWindow;
+const navbarGetCurrentDefaultScreen = (state, defaultScreen) => state.items.map(o => o.href).find(o => o === (0, HashTools_1.getWindowLocationHash)()) || defaultScreen;
+exports.navbarGetCurrentDefaultScreen = navbarGetCurrentDefaultScreen;
 //# sourceMappingURL=NavbarAppState.js.map

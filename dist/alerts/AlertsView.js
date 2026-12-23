@@ -1,21 +1,19 @@
-import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
-import { useCursor } from "@k35/react-external-store";
-import { Fragment } from "react";
-import { alertsDel } from "./AlertsAppState";
-export var Alert = function (_a) {
-    var type = _a.type, children = _a.children, onClose = _a.onClose;
-    return (_jsxs("div", { className: "alert alert-".concat(type, " alert-dismissible"), role: "alert", children: [children, onClose
-                ?
-                    _jsx("button", { type: "button", className: "close", onClick: onClose, children: _jsx("span", { children: "\u00D7" }) })
-                :
-                    null] }));
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Alerts = exports.Alert = void 0;
+const jsx_runtime_1 = require("react/jsx-runtime");
+const react_external_store_1 = require("@k35/react-external-store");
+const react_1 = require("react");
+const AlertsAppState_1 = require("./AlertsAppState");
+const Alert = ({ type, children, onClose }) => ((0, jsx_runtime_1.jsxs)("div", { className: `alert alert-${type} alert-dismissible`, role: "alert", children: [children, onClose
+            ?
+                (0, jsx_runtime_1.jsx)("button", { type: "button", className: "close", onClick: onClose, children: (0, jsx_runtime_1.jsx)("span", { children: "\u00D7" }) })
+            :
+                null] }));
+exports.Alert = Alert;
+const Alerts = ({ cursor }) => {
+    const alerts = (0, react_external_store_1.useCursor)(cursor);
+    return ((0, jsx_runtime_1.jsx)(react_1.Fragment, { children: alerts.map(({ id, type, message }) => (0, jsx_runtime_1.jsx)(exports.Alert, { type: type, onClose: () => cursor.update(state => (0, AlertsAppState_1.alertsDel)(state, id)).push(), children: message }, id)) }));
 };
-export var Alerts = function (_a) {
-    var cursor = _a.cursor;
-    var alerts = useCursor(cursor);
-    return (_jsx(Fragment, { children: alerts.map(function (_a) {
-            var id = _a.id, type = _a.type, message = _a.message;
-            return _jsx(Alert, { type: type, onClose: function () { return cursor.update(function (state) { return alertsDel(state, id); }).push(); }, children: message }, id);
-        }) }));
-};
+exports.Alerts = Alerts;
 //# sourceMappingURL=AlertsView.js.map

@@ -1,20 +1,23 @@
-import { asUpdate } from "@k35/fp";
-export var inputDateAppStateInit = "";
-export var newInputDateAppStateInit = function () { return ""; };
-export var inputDateValue = function (state) {
-    return (state === null || state === void 0 ? void 0 : state.trim().length) > 0
-        ? new Date(state)
-        : undefined;
-};
-export var getInputDateValueWithTZ = function (state) {
-    return (state === null || state === void 0 ? void 0 : state.trim().length) > 0
-        ? new Date(Date.parse(state) + new Date().getTimezoneOffset() * 60 * 1000)
-        : undefined;
-};
-export var inputDateSetValue = function (state, date) {
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.inputDateSetValueU = exports.inputDateSetValue = exports.getInputDateValueWithTZ = exports.inputDateValue = exports.newInputDateAppStateInit = exports.inputDateAppStateInit = void 0;
+const fp_1 = require("@k35/fp");
+exports.inputDateAppStateInit = "";
+const newInputDateAppStateInit = () => "";
+exports.newInputDateAppStateInit = newInputDateAppStateInit;
+const inputDateValue = (state) => state?.trim().length > 0
+    ? new Date(state)
+    : undefined;
+exports.inputDateValue = inputDateValue;
+const getInputDateValueWithTZ = (state) => state?.trim().length > 0
+    ? new Date(Date.parse(state) + new Date().getTimezoneOffset() * 60 * 1000)
+    : undefined;
+exports.getInputDateValueWithTZ = getInputDateValueWithTZ;
+const inputDateSetValue = (state, date) => {
     if (!date)
         return "";
     return date.toISOString();
 };
-export var inputDateSetValueU = asUpdate(inputDateSetValue);
+exports.inputDateSetValue = inputDateSetValue;
+exports.inputDateSetValueU = (0, fp_1.asUpdate)(exports.inputDateSetValue);
 //# sourceMappingURL=InputDateAppState.js.map

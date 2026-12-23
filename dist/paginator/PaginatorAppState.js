@@ -1,27 +1,27 @@
-var __assign = (this && this.__assign) || function () {
-    __assign = Object.assign || function(t) {
-        for (var s, i = 1, n = arguments.length; i < n; i++) {
-            s = arguments[i];
-            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
-                t[p] = s[p];
-        }
-        return t;
-    };
-    return __assign.apply(this, arguments);
-};
-import { asUpdate } from "@k35/fp";
-export var paginatorSizes = [10, 20, 50, 100];
-export var paginatorAppStateInit = {
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.paginatorSetPageSizeU = exports.paginatorSetPageSize = exports.paginatorToNextPage = exports.paginatorToPrevPage = exports.paginatorToFirstPage = exports.paginatorValue = exports.paginatorAppStateInit = exports.paginatorSizes = void 0;
+const fp_1 = require("@k35/fp");
+exports.paginatorSizes = [10, 20, 50, 100];
+exports.paginatorAppStateInit = {
     page: 0,
     size: 10
 };
-export var paginatorValue = function (_a) {
-    var page = _a.page, size = _a.size;
-    return ({ page: page, size: size });
-};
-export var paginatorToFirstPage = function (state) { return (__assign(__assign({}, state), { page: 0 })); };
-export var paginatorToPrevPage = function (state) { return (__assign(__assign({}, state), { page: state.page === 0 ? 0 : state.page - 1 })); };
-export var paginatorToNextPage = function (state) { return (__assign(__assign({}, state), { page: state.page + 1 })); };
-export var paginatorSetPageSize = function (state, size) { return (__assign(__assign({}, state), { size: size })); };
-export var paginatorSetPageSizeU = asUpdate(paginatorSetPageSize);
+const paginatorValue = ({ page, size }) => ({ page, size });
+exports.paginatorValue = paginatorValue;
+const paginatorToFirstPage = (state) => ({ ...state, page: 0 });
+exports.paginatorToFirstPage = paginatorToFirstPage;
+const paginatorToPrevPage = (state) => ({
+    ...state,
+    page: state.page === 0 ? 0 : state.page - 1
+});
+exports.paginatorToPrevPage = paginatorToPrevPage;
+const paginatorToNextPage = (state) => ({
+    ...state,
+    page: state.page + 1
+});
+exports.paginatorToNextPage = paginatorToNextPage;
+const paginatorSetPageSize = (state, size) => ({ ...state, size });
+exports.paginatorSetPageSize = paginatorSetPageSize;
+exports.paginatorSetPageSizeU = (0, fp_1.asUpdate)(exports.paginatorSetPageSize);
 //# sourceMappingURL=PaginatorAppState.js.map

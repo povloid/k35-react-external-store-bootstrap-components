@@ -1,21 +1,13 @@
-var __assign = (this && this.__assign) || function () {
-    __assign = Object.assign || function(t) {
-        for (var s, i = 1, n = arguments.length; i < n; i++) {
-            s = arguments[i];
-            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
-                t[p] = s[p];
-        }
-        return t;
-    };
-    return __assign.apply(this, arguments);
-};
-import { asUpdate } from "@k35/fp";
-export var navAppStateInit = {
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.navSetActiveU = exports.navSetActive = exports.navIsActive = exports.navAppStateInit = void 0;
+const fp_1 = require("@k35/fp");
+exports.navAppStateInit = {
     active: "none",
 };
-export var navIsActive = function (state, acitve) {
-    return state.active === acitve;
-};
-export var navSetActive = function (state, active) { return (__assign(__assign({}, state), { active: active })); };
-export var navSetActiveU = asUpdate(navSetActive);
+const navIsActive = (state, acitve) => state.active === acitve;
+exports.navIsActive = navIsActive;
+const navSetActive = (state, active) => ({ ...state, active: active });
+exports.navSetActive = navSetActive;
+exports.navSetActiveU = (0, fp_1.asUpdate)(exports.navSetActive);
 //# sourceMappingURL=NavAppState.js.map

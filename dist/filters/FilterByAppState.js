@@ -1,19 +1,19 @@
-var __assign = (this && this.__assign) || function () {
-    __assign = Object.assign || function(t) {
-        for (var s, i = 1, n = arguments.length; i < n; i++) {
-            s = arguments[i];
-            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
-                t[p] = s[p];
-        }
-        return t;
-    };
-    return __assign.apply(this, arguments);
-};
-import { asUpdate } from "@k35/fp";
-export var fileterByIsActive = function (state) { return state.isActive; };
-export var fileterByIsNotActive = function (state) { return !state.isActive; };
-export var fileterBySetActive = function (state) { return (__assign(__assign({}, state), { isActive: true })); };
-export var fileterBySetNotActive = function (state) { return (__assign(__assign({}, state), { isActive: false })); };
-export var fileterBySetActiveAs = function (state, isActive) { return (__assign(__assign({}, state), { isActive: isActive })); };
-export var fileterBySetActiveAsU = asUpdate(fileterBySetActiveAs);
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.fileterBySetActiveAsU = exports.fileterBySetActiveAs = exports.fileterBySetNotActive = exports.fileterBySetActive = exports.fileterByIsNotActive = exports.fileterByIsActive = void 0;
+const fp_1 = require("@k35/fp");
+const fileterByIsActive = (state) => state.isActive;
+exports.fileterByIsActive = fileterByIsActive;
+const fileterByIsNotActive = (state) => !state.isActive;
+exports.fileterByIsNotActive = fileterByIsNotActive;
+const fileterBySetActive = (state) => ({ ...state, isActive: true });
+exports.fileterBySetActive = fileterBySetActive;
+const fileterBySetNotActive = (state) => ({ ...state, isActive: false });
+exports.fileterBySetNotActive = fileterBySetNotActive;
+const fileterBySetActiveAs = (state, isActive) => ({
+    ...state,
+    isActive
+});
+exports.fileterBySetActiveAs = fileterBySetActiveAs;
+exports.fileterBySetActiveAsU = (0, fp_1.asUpdate)(exports.fileterBySetActiveAs);
 //# sourceMappingURL=FilterByAppState.js.map

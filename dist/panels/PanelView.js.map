@@ -1,1 +1,1 @@
-{"version":3,"file":"PanelView.js","sourceRoot":"","sources":["../../src/panels/PanelView.tsx"],"names":[],"mappings":";AAGA,MAAM,CAAC,IAAM,KAAK,GAAG,UAAC,KAAmD;IACrE,OAAO,cAAK,SAAS,EAAE,QAAQ,GAAG,KAAK,CAAC,SAAS,YAAG,KAAK,CAAC,QAAQ,GAAO,CAAA;AAC7E,CAAC,CAAA"}
+{"version":3,"file":"PanelView.js","sourceRoot":"","sources":["../../src/panels/PanelView.tsx"],"names":[],"mappings":";;;;AAGO,MAAM,KAAK,GAAG,CAAC,KAAmD,EAAE,EAAE;IACzE,OAAO,gCAAK,SAAS,EAAE,QAAQ,GAAG,KAAK,CAAC,SAAS,YAAG,KAAK,CAAC,QAAQ,GAAO,CAAA;AAC7E,CAAC,CAAA;AAFY,QAAA,KAAK,SAEjB"}

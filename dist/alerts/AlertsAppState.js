@@ -1,24 +1,18 @@
-var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
-    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
-        if (ar || !(i in from)) {
-            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
-            ar[i] = from[i];
-        }
-    }
-    return to.concat(ar || Array.prototype.slice.call(from));
-};
-import { asUpdate } from "@k35/fp";
-var id = 0;
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.alertsDelU = exports.alertsDel = exports.alertsAddU = exports.alertsAdd = exports.alertsClear = exports.alertsAppStateInit = void 0;
+const fp_1 = require("@k35/fp");
+let id = 0;
 function generateNextId() {
-    return "alert-".concat(id++);
+    return `alert-${id++}`;
 }
-export var alertsAppStateInit = [];
-export var alertsClear = function () { return []; };
-export var alertsAdd = function (alerts, _a) {
-    var type = _a.type, message = _a.message, id = _a.id;
-    return __spreadArray(__spreadArray([], alerts, true), [{ type: type, message: message, id: id || generateNextId() }], false);
-};
-export var alertsAddU = asUpdate(alertsAdd);
-export var alertsDel = function (alerts, alertId) { return __spreadArray([], alerts.filter(function (a) { return a.id !== alertId; }), true); };
-export var alertsDelU = asUpdate(alertsDel);
+exports.alertsAppStateInit = [];
+const alertsClear = () => [];
+exports.alertsClear = alertsClear;
+const alertsAdd = (alerts, { type, message, id }) => [...alerts, { type, message, id: id || generateNextId() }];
+exports.alertsAdd = alertsAdd;
+exports.alertsAddU = (0, fp_1.asUpdate)(exports.alertsAdd);
+const alertsDel = (alerts, alertId) => [...alerts.filter((a) => a.id !== alertId)];
+exports.alertsDel = alertsDel;
+exports.alertsDelU = (0, fp_1.asUpdate)(exports.alertsDel);
 //# sourceMappingURL=AlertsAppState.js.map

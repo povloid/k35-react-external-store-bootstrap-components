@@ -1,28 +1,29 @@
 {
     "compilerOptions": {
-        "target": "es2022",
+        "target": "es2025",
         "lib": [
             "dom",
             "dom.iterable",
             "es2023"
         ],
-        "module": "esnext",
-        "moduleResolution": "bundler",
+        "module": "node20",
+        "moduleResolution": "node16",
         "jsx": "react-jsx",
-        // Строгие проверки — то, чего не хватало
         "strict": true,
-        // Разрешение модулей
-        "allowImportingTsExtensions": true, // см. пояснение ниже
         "resolveJsonModule": true,
-        "esModuleInterop": true,
         "isolatedModules": true,
         "allowJs": true,
         "skipLibCheck": true,
-        // Доп. проверки
         "noFallthroughCasesInSwitch": true,
         "noUncheckedSideEffectImports": true,
-        "noEmit": true,
-        "outDir": "./dist"
+        "declaration": true,
+        "noImplicitAny": true,
+        "noUnusedLocals": false,
+        "noUnusedParameters": false,
+        "removeComments": true,
+        "sourceMap": true,
+        "outDir": "./dist",
+        "rootDir": "./src",
     },
     "include": [
         "./src/**/*.tsx",
